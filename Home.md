@@ -120,7 +120,7 @@ Edit user info/general settings.
 
 **Example**  
 ```js
-// Enable 'Send email when messaged'
+// Disable 'Send email when messaged'
 client.setUserInfo({receive_dmails: false})
 ```
 <a name="Client+getNotificationSettings"></a>
